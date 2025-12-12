@@ -1,0 +1,48 @@
+body {
+    margin: 0px;
+}
+
+/*Utilities classes*/
+.focus-menu {
+    text-decoration: underline;
+    text-decoration-color: orangered;
+}
+
+.flex-h-c-c {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10em;
+}
+
+.flex-v-c {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/*Non-utilities classes*/
+.menu {
+    background-color: black;
+}
+
+.main-content {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.menu li {
+    list-style-type: none;
+}
+
+.menu a {
+    color: orange;
+    text-decoration: none;
+}
+
+.footer {
+    color: white;
+    background-color: black;
+}
